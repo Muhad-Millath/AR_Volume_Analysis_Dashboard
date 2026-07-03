@@ -45,7 +45,7 @@ By leveraging robust data engineering pipelines, the system surfaces real-time i
 ---
 
 ## 👩‍💻 Author
-**Muhad MIllath | [Your Field of Interest]
+**Muhad MIllath | Data Analytics & BI Enthusiast
 
 ---
 
